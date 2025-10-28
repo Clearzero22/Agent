@@ -1,0 +1,25 @@
+[project]
+name = "test_craweai"
+version = "0.1.0"
+description = "test_craweai using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]==1.2.1",
+    "httpx[socks]>=0.28.1",
+]
+
+[project.scripts]
+test_craweai = "test_craweai.main:run"
+run_crew = "test_craweai.main:run"
+train = "test_craweai.main:train"
+replay = "test_craweai.main:replay"
+test = "test_craweai.main:test"
+run_with_trigger = "test_craweai.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"
